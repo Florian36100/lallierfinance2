@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>Économiser sur vos abonnements - Lallier Finance</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", sans-serif; color: #1a2e2d; background: #f8f9fa; line-height: 1.7; }
+    a { color: #025955; text-decoration: none; }
+    nav { background: rgba(255,255,255,0.97); backdrop-filter: blur(16px); padding: 18px 60px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 1px 0 rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 100; }
+    .nav-logo { font-size: 18px; font-weight: 800; color: #025955; }
+    .nav-right { display: flex; align-items: center; gap: 20px; }
+    .nav-back { font-size: 14px; font-weight: 600; color: #025955; }
+    .nav-back:hover { color: #397f77; }
+    .lang-switcher { display: flex; align-items: center; gap: 6px; }
+    .lang-btn { background: transparent; border: 1.5px solid #025955; color: #025955; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 700; cursor: pointer; font-family: "Inter", sans-serif; transition: all 0.2s; }
+    .lang-btn.active, .lang-btn:hover { background: #025955; color: white; }
+    .lang-sep { color: #ccc; font-size: 13px; }
+    .article-hero { background: linear-gradient(135deg, #025955, #014440); color: white; padding: 80px 60px; text-align: center; }
+    .article-tag { display: inline-block; background: rgba(255,255,255,0.15); color: white; font-size: 12px; font-weight: 700; padding: 5px 14px; border-radius: 20px; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 20px; }
+    .article-hero h1 { font-size: 42px; font-weight: 800; letter-spacing: -0.5px; max-width: 760px; margin: 0 auto 20px; line-height: 1.15; }
+    .article-date { opacity: 0.7; font-size: 14px; }
+    .article-body { max-width: 780px; margin: 60px auto; padding: 0 30px 80px; }
+    .article-body h2 { font-size: 26px; font-weight: 800; color: #025955; margin: 48px 0 16px; letter-spacing: -0.3px; }
+    .article-body p { font-size: 17px; color: #334; line-height: 1.85; margin-bottom: 20px; }
+    .saving-row { background: white; border-radius: 16px; padding: 24px 28px; margin: 16px 0; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 12px rgba(2,89,85,0.07); border: 1px solid rgba(2,89,85,0.06); gap: 20px; }
+    .saving-row .label { font-weight: 700; color: #025955; font-size: 16px; }
+    .saving-row .desc { font-size: 14px; color: #4a6a69; margin-top: 4px; }
+    .saving-badge { background: #025955; color: white; border-radius: 12px; padding: 8px 18px; font-weight: 700; font-size: 15px; white-space: nowrap; }
+    .cta-box { background: linear-gradient(135deg, #025955, #014440); color: white; border-radius: 20px; padding: 40px; text-align: center; margin-top: 60px; }
+    .cta-box h3 { font-size: 22px; font-weight: 700; margin-bottom: 12px; }
+    .cta-box p { opacity: 0.85; margin-bottom: 24px; }
+    .cta-btn { display: inline-block; background: white; color: #025955; padding: 13px 32px; border-radius: 12px; font-weight: 700; font-size: 15px; transition: all 0.2s; }
+    .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.15); }
+  </style>
+</head>
+<body>
+  <nav>
+    <span class="nav-logo">Lallier Finance</span>
+    <div class="nav-right">
+      <div class="lang-switcher">
+        <button class="lang-btn active" id="btn-fr" onclick="setLang('fr')">🇫🇷 FR</button>
+        <span class="lang-sep">|</span>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">🇬🇧 EN</button>
+      </div>
+      <a class="nav-back" href="index.html" data-i18n="back">← Retour au site</a>
+    </div>
+  </nav>
+
+  <div class="article-hero">
+    <div class="article-tag" data-i18n="tag">Abonnements</div>
+    <h1 data-i18n="title">Comment économiser 300€ par an sur vos abonnements</h1>
+    <p class="article-date" data-i18n="date">28 février 2026</p>
+  </div>
+
+  <div class="article-body">
+    <p data-i18n="intro">Internet, mobile, énergie… Chaque mois, des dizaines d'euros s'échappent de votre budget sans que vous vous en rendiez compte. Voici les postes où les économies sont les plus rapides à réaliser.</p>
+
+    <h2 data-i18n="h2a">Les postes les plus rentables à optimiser</h2>
+
+    <div class="saving-row">
+      <div>
+        <div class="label">📱 <span data-i18n="r1l">Forfait mobile</span></div>
+        <div class="desc" data-i18n="r1d">Passer d'un forfait 30€ à un opérateur low-cost à 10€ sans perte de qualité</div>
+      </div>
+      <div class="saving-badge">-240€/an</div>
+    </div>
+    <div class="saving-row">
+      <div>
+        <div class="label">🌐 <span data-i18n="r2l">Box internet</span></div>
+        <div class="desc" data-i18n="r2d">Renégocier ou changer de fournisseur à offre équivalente</div>
+      </div>
+      <div class="saving-badge">-120€/an</div>
+    </div>
+    <div class="saving-row">
+      <div>
+        <div class="label">⚡ <span data-i18n="r3l">Électricité</span></div>
+        <div class="desc" data-i18n="r3d">Quitter EDF pour un fournisseur alternatif moins cher</div>
+      </div>
+      <div class="saving-badge">-80€/an</div>
+    </div>
+    <div class="saving-row">
+      <div>
+        <div class="label">🏦 <span data-i18n="r4l">Banque</span></div>
+        <div class="desc" data-i18n="r4d">Passer à une banque en ligne (Boursorama, Hello Bank…)</div>
+      </div>
+      <div class="saving-badge">-120€/an</div>
+    </div>
+
+    <h2 data-i18n="h2b">La méthode Lallier Finance</h2>
+    <p data-i18n="p2">Envoyez-nous simplement vos factures actuelles. En 48h, nous analysons chaque poste et vous proposons des alternatives concrètes — sans démarche de votre côté. Nous nous occupons de tout.</p>
+    <p data-i18n="p3">En moyenne, nos clients économisent <strong>200€ par an</strong> dès la première optimisation.</p>
+
+    <div class="cta-box">
+      <h3 data-i18n="ctah">Prêt à réduire vos factures ?</h3>
+      <p data-i18n="ctap">Envoyez-nous vos factures et recevez une analyse gratuite sous 48h.</p>
+      <a class="cta-btn" href="index.html#send-bills" data-i18n="ctabtn">Envoyer mes factures</a>
+    </div>
+  </div>
+
+  <script>
+    const t = {
+      fr: {
+        back: '← Retour au site', tag: 'Abonnements',
+        title: 'Comment économiser 300€ par an sur vos abonnements',
+        date: '28 février 2026',
+        intro: 'Internet, mobile, énergie… Chaque mois, des dizaines d\'euros s\'échappent de votre budget sans que vous vous en rendiez compte. Voici les postes où les économies sont les plus rapides à réaliser.',
+        h2a: 'Les postes les plus rentables à optimiser',
+        r1l: 'Forfait mobile', r1d: 'Passer d\'un forfait 30€ à un opérateur low-cost à 10€ sans perte de qualité',
+        r2l: 'Box internet', r2d: 'Renégocier ou changer de fournisseur à offre équivalente',
+        r3l: 'Électricité', r3d: 'Quitter EDF pour un fournisseur alternatif moins cher',
+        r4l: 'Banque', r4d: 'Passer à une banque en ligne (Boursorama, Hello Bank…)',
+        h2b: 'La méthode Lallier Finance',
+        p2: 'Envoyez-nous simplement vos factures actuelles. En 48h, nous analysons chaque poste et vous proposons des alternatives concrètes — sans démarche de votre côté. Nous nous occupons de tout.',
+        p3: 'En moyenne, nos clients économisent 200€ par an dès la première optimisation.',
+        ctah: 'Prêt à réduire vos factures ?', ctap: 'Envoyez-nous vos factures et recevez une analyse gratuite sous 48h.', ctabtn: 'Envoyer mes factures',
+      },
+      en: {
+        back: '← Back to site', tag: 'Subscriptions',
+        title: 'How to save €300 a year on your subscriptions',
+        date: 'February 28, 2026',
+        intro: 'Internet, mobile, energy… Every month, dozens of euros slip out of your budget without you noticing. Here are the areas where savings are quickest to achieve.',
+        h2a: 'The most profitable areas to optimize',
+        r1l: 'Mobile plan', r1d: 'Switch from a €30 plan to a low-cost provider at €10 with no loss of quality',
+        r2l: 'Internet box', r2d: 'Renegotiate or switch provider for an equivalent offer',
+        r3l: 'Electricity', r3d: 'Leave your current provider for a cheaper alternative',
+        r4l: 'Bank', r4d: 'Switch to an online bank (Revolut, N26, Monzo…)',
+        h2b: 'The Lallier Finance method',
+        p2: 'Simply send us your current bills. Within 48 hours, we analyze each item and suggest concrete alternatives — with no effort on your part. We handle everything.',
+        p3: 'On average, our clients save €200 per year from the very first optimization.',
+        ctah: 'Ready to cut your bills?', ctap: 'Send us your bills and receive a free analysis within 48 hours.', ctabtn: 'Send my bills',
+      }
+    };
+
+    function setLang(lang) {
+      document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (t[lang][key]) el.textContent = t[lang][key];
+      });
+      localStorage.setItem('lang', lang);
+    }
+    const urlLang = new URLSearchParams(window.location.search).get("lang"); setLang(urlLang || localStorage.getItem("lang") || "fr");
+  </script>
+</body>
+</html>

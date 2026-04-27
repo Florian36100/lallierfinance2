@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>Lallier Finance</title>
+  <meta
+  name="description"
+  content="Nous accompagnons les particuliers dans l'optimisation de leurs abonnements ainsi que dans la création d'épargne"
+  />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/bootstrap-grid.min.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/burger.css" />
+  <script src="js/jquery-3.6.0.min.js"></script>
+  <script src="js/fadein.js"></script>
+  <script
+  async
+  src="https://www.googletagmanager.com/gtag/js?id=G-Y3JX1CZZN7"
+  ></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+
+    gtag("config", "G-Y3JX1CZZN7");
+  </script>
+  <script>
+    function submitContactForm(event) {
+      event.preventDefault();
+
+      const fullname = $("#fullname").val();
+      const postalCode = $("#postalCode").val();
+      const email = $("#email").val();
+      const phone = $("#phone").val();
+      const message = $("#message").val();
+      const data = {
+        fullname,
+        postalCode,
+        email,
+        phone,
+        message,
+      };
+
+      $.ajax({
+        type: "POST",
+        url: "https://kghf0ctm3j.execute-api.eu-west-3.amazonaws.com/contact-form",
+        dataType: "json",
+        crossDomain: "true",
+        contentType: "application/json; charset=utf-8",
+        data: JSON.stringify(data),
+        success: function () {
+          window.location.replace(
+            "https://lallierfinance.com/contact-form.html"
+            );
+        },
+      });
+    }
+  </script>
+</head>
+<body>
+
+  <div class="container-fluid">
+    <nav>
+      <a class="logo" href="/"
+        ><img src="images/logo.png" height="70" alt="Lallier Finance logo"
+      /></a>
+      <div class="container-links">
+      <ul class="nav-links">
+        <li><a class="active" href="/" data-i18n="nav.home">Accueil</a></li>
+        <li id="link"><a href="#about" data-i18n="nav.about">À propos de notre activité</a></li>
+        <li id="link1"><a href="#our-services" data-i18n="nav.services">Nos services</a></li>
+        <li id="link2"><a href="#send-bills" data-i18n="nav.bills">Vos factures</a></li>
+        <li><a href="#blog" data-i18n="nav.blog">Blog</a></li>
+        <li id="link3"><a href="#contact-us" data-i18n="nav.contact">Nous contacter</a></li>
+        <li class="lang-switcher-inline">
+          <button class="lang-btn active" id="btn-fr" onclick="setLang('fr')">🇫🇷</button>
+          <button class="lang-btn" id="btn-en" onclick="setLang('en')">🇬🇧</button>
+        </li>
+      </ul>
+    </div>
+
+      <div class="burger">
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="line3"></div>
+      </div>
+    </nav>
+    <div class="landing">
+      <div class="row justify-content-center">
+        <div class="col-8">
+          <h2 class="text" data-i18n="hero.title">
+            Avec vos économies, quelle sera votre prochaine destination?
+          </h2>
+        </div>
+      </div>
+    </div>
+    <div class="about" id="about">
+      <div class="row">
+        <div class="col content">
+          <h2 class="fadeIn" data-i18n="about.title">À propos de notre activité</h2>
+          <p class="fadeIn" data-i18n="about.subtitle">Votre spécialiste de l'optimisation budgétaire</p>
+          <p class="fadeIn" data-i18n="about.p1">En tant que conseiller, nous accompagnons les particuliers dans l'optimisation de vos abonnements ainsi que dans la création d'épargne. Nous offrons un éventail complet de services, adaptables selon vos besoins. Quels que soient vos objectifs, réalisons-les ensemble.</p>
+          <p class="fadeIn" data-i18n="about.p2">Notre équipe d'experts et prête à vous aider à réaliser des économies. Contactez-nous dès aujourd'hui.</p>
+          <a class="button" href="#contact-us" data-i18n="about.btn">Nous contacter</a>
+        </div>
+      </div>
+    </div>
+    <!-- Chiffres clés -->
+    <div class="stats-section">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value">
+            <div class="stat-number" data-target="200">0</div>
+            <div class="stat-suffix">€</div>
+          </div>
+          <div class="stat-label" data-i18n="stats.saved">économisés en moyenne par client</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">
+            <div class="stat-number" data-target="48">0</div>
+            <div class="stat-suffix">h</div>
+          </div>
+          <div class="stat-label" data-i18n="stats.response">délai de réponse garanti</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">
+            <div class="stat-number" data-target="100">0</div>
+            <div class="stat-suffix">%</div>
+          </div>
+          <div class="stat-label" data-i18n="stats.free">gratuit et sans engagement</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="services" id="our-services">
+      <div class="row">
+        <div class="col content">
+          <h2 class="fadeIn" data-i18n="services.title">Nos services</h2>
+          <div class="row justify-content-center services-gap">
+            <div class="col-4">
+              <div class="content">
+                <h3 class="fadeIn" data-i18n="services.s1.title">Optimisation budgétaire</h3>
+                <p class="fadeIn" data-i18n="services.s1.p">Notre objectif premier est de vous faire gagner de l'argent sur vos abonnements. Des économies considérables peuvent être réalisées chaque année. Soyez zen, on fait jouer la concurrence pour vous et nous prenons en charge les démarches.</p>
+              </div>
+              <img
+              src="images/optimisation-budgetaire.jpg"
+              alt="Optimisation budgetaire"
+              />
+            </div>
+            <div class="col-4">
+              <div class="content">
+                <h3 class="fadeIn" data-i18n="services.s2.title">Création d'épargne</h3>
+                <p class="fadeIn" data-i18n="services.s2.p">Afin de constituer un fond d'urgence pour un projet, faire un voyage, pour acquérir un bien immobilier ou pour votre retraite. Avec de l'épargne vous aborderez l'avenir avec sérénité. Commençons maintenant à bâtir votre épargne de demain.</p>
+              </div>
+              <img
+              src="images/creation-d-epargne.jpg"
+              alt="Création d'épargne"
+              />
+            </div>
+            <div class="col-4">
+              <div class="content">
+                <h3 class="fadeIn" data-i18n="services.s3.title">Investissement</h3>
+                <p class="fadeIn" data-i18n="services.s3.p">Notre expertise des marchés financiers à votre service. Que vous souhaitiez une analyse financière qu'il s'agisse d'une action, un indice, une matière première, une devise, ou une crypto-monnaie. Nous analyserons ensemble l'actif de votre choix.</p>
+              </div>
+              <img src="images/investissement.jpg" alt="Investissement" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bills" id="send-bills">
+      <div class="row">
+        <div class="col-6 image"></div>
+        <div class="col col-lg-6 content justify-content-center">
+          <h2 class="fadeIn" data-i18n="bills.title">C'est simple, envoyez-nous vos factures</h2>
+          <p class="fadeIn" data-i18n="bills.p1">Choisissez sur lesquels de vos abonnements vous souhaitez réaliser des économies. Nous nous chargeons d'étudier vos factures et nous vous garantissons de vous faire payer le meilleur prix.</p>
+          <p class="fadeIn" data-i18n="bills.p2">Une étude personnalisée vous sera envoyée sous 48h ouvrables.</p>
+          <p class="fadeIn" data-i18n="bills.p3">Deux possibilités:<br />On a trouvé une offre attractive et on vous propose de changer de fournisseur ou vous avez déjà un tarif optimisé et, dans ce cas, on garde un œil sur votre contrat et on revient vers vous si une offre plus avantageuse se présente.</p>
+          <p class="fadeIn" data-i18n="bills.p4">Pourquoi vos factures?</p>
+          <p class="fadeIn" data-i18n="bills.p5">Car c'est plus simple et cela nous permet d'étudier avec précision votre situation.</p>
+          <p class="fadeIn" data-i18n="bills.p6">Toutes vos données sont sécurisées avec une politique stricte de protection et de confidentialité. Nous ne faisons pas commerce de vos données.</p>
+          <ul>
+            <li class="fadeIn">
+              <img src="images/mobile.svg" width="48" alt="Mobile" />
+              Mobile
+            </li>
+            <li class="fadeIn">
+              <img
+              src="images/box-internet.svg"
+              width="48"
+              alt="Box internet"
+              />
+              Box internet
+            </li>
+            <li class="fadeIn">
+              <img
+              src="images/electricite.svg"
+              width="48"
+              alt="Électricité"
+              />
+              Électricité
+            </li>
+            <li class="fadeIn">
+              <img src="images/gaz.svg" width="48" alt="Gaz" />
+              Gaz
+            </li>
+            <li class="fadeIn">
+              <img src="images/banque.svg" width="48" alt="Banque" />
+              Banque
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!-- Blog -->
+    <div class="blog" id="blog">
+      <div class="blog-container">
+        <h2 class="fadeIn" data-i18n="blog.title">Blog</h2>
+        <p class="blog-subtitle fadeIn" data-i18n="blog.subtitle">Conseils, actualités et astuces pour optimiser vos finances</p>
+        <div class="blog-grid">
+          <article class="blog-card">
+            <div class="blog-tag" data-i18n="blog.tag1">Épargne</div>
+            <h3 data-i18n="blog.a1.title">5 conseils pour commencer à épargner dès aujourd'hui</h3>
+            <p data-i18n="blog.a1.excerpt">Mettre de côté n'est pas réservé aux hauts revenus. Découvrez comment créer une habitude d'épargne efficace, quel que soit votre budget.</p>
+            <div class="blog-meta">
+              <span class="blog-date" data-i18n="blog.a1.date">12 mars 2026</span>
+              <a href="blog-epargne.html" class="blog-read blog-link" data-i18n="blog.read">Lire l'article →</a>
+            </div>
+          </article>
+          <article class="blog-card">
+            <div class="blog-tag" data-i18n="blog.tag2">Abonnements</div>
+            <h3 data-i18n="blog.a2.title">Comment économiser 300€ par an sur vos abonnements</h3>
+            <p data-i18n="blog.a2.excerpt">Internet, mobile, énergie… Les Français paient en moyenne 30% de trop sur leurs abonnements. Voici les leviers à actionner pour réduire la facture.</p>
+            <div class="blog-meta">
+              <span class="blog-date" data-i18n="blog.a2.date">28 février 2026</span>
+              <a href="blog-abonnements.html" class="blog-read blog-link" data-i18n="blog.read">Lire l'article →</a>
+            </div>
+          </article>
+          <article class="blog-card">
+            <div class="blog-tag" data-i18n="blog.tag3">Investissement</div>
+            <h3 data-i18n="blog.a3.title">Bitcoin, ETF, livret A : quelle stratégie pour 2026 ?</h3>
+            <p data-i18n="blog.a3.excerpt">Dans un contexte de marchés volatils, comment arbitrer entre sécurité et performance ? Décryptage des options disponibles pour un particulier.</p>
+            <div class="blog-meta">
+              <span class="blog-date" data-i18n="blog.a3.date">10 janvier 2026</span>
+              <a href="blog-investissement.html" class="blog-read blog-link" data-i18n="blog.read">Lire l'article →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-us" id="contact-us">
+      <div class="content">
+        <h2 class="fadeIn" data-i18n="contact.title">Nous contacter</h2>
+        <div class="row justify-content-center">
+          <div class="col col-md-6 contact-info">
+            <h3 data-i18n="contact.h3">Parlons ensemble</h3>
+            <p data-i18n="contact.p1">Notre équipe est à votre disposition pour répondre à toutes vos questions et vous accompagner dans l'optimisation de votre budget.</p>
+            <p data-i18n="contact.p2">Remplissez le formulaire et nous vous recontacterons dans les plus brefs délais pour discuter de vos besoins.</p>
+          </div>
+          <div class="col col-md-6">
+            <form>
+              <ul class="wrapper">
+                <li class="form-row">
+                  <label data-i18n="form.name">Nom complet</label>
+                  <input type="text" id="fullname" placeholder="Jean Dupont" data-i18n-placeholder="form.namePh" />
+                </li>
+                <li class="form-row">
+                  <label data-i18n="form.postal">Code postal</label>
+                  <input type="text" id="postalCode" placeholder="75001" />
+                </li>
+                <li class="form-row">
+                  <label data-i18n="form.email">Adresse e-mail</label>
+                  <input type="email" id="email" placeholder="jean.dupont@example.com" data-i18n-placeholder="form.emailPh" />
+                </li>
+                <li class="form-row">
+                  <label data-i18n="form.phone">Téléphone</label>
+                  <input type="tel" id="phone" placeholder="06 12 34 56 78" data-i18n-placeholder="form.phonePh" />
+                </li>
+                <li class="form-row">
+                  <label data-i18n="form.message">Votre message</label>
+                  <textarea id="message" placeholder="Décrivez votre projet ou vos besoins..." data-i18n-placeholder="form.messagePh"></textarea>
+                </li>
+                <li class="form-row">
+                  <button class="button" onClick="submitContactForm(event)" data-i18n="form.send">
+                    Envoyer le message
+                  </button>
+                </li>
+              </ul>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <img
+    src="images/brainstormer.jpg"
+    alt="Brainstormer"
+    class="brainstormer"
+    />
+    <div class="testimonials">
+      <div class="row justify-content-center">
+        <div class="col-8">
+          <h2 class="fadeIn testimonials-title" data-i18n="testimonial.title">Témoignage</h2>
+          <p class="text fadeIn" data-i18n="testimonial.text">« Je tenais à vous remercier pour toutes vos bonnes recommandations et la patience dont vous avez su prendre à mon égard dans la prise en main de mes dossiers et factures qui pour certaines devenaient assez coûteuses. Votre conseil pour le changement de banque à été salutaire car il me permet de réaliser aujourd'hui une économie de plus de 200 euros à l'année. Bien que réticent au départ, vous avez su me convaincre et surtout aider à franchir le pas. Pour mon fournisseur d'accès, non seulement je paie moins et la cerise sur le gâteau cela m'a permis d'avoir des datas supplémentaires; ce qui m'arrange bien car je passe beaucoup de temps sur internet. Bien cordialement »</p>
+          <p class="author fadeIn">Pascal F.</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <div class="row justify-content-center">
+        <div class="col-8">
+          <p class="text legal fadeIn" data-i18n="footer.legal">Mentions légales | Lallier Finance 2023 - Tous droits réservés |</p>
+          <p class="text hoster fadeIn" data-i18n="footer.hoster">Hébergé chez Amazon Web Services EMEA SARL, 38 avenue John F. Kennedy L-1855, Luxembourg</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+<script src="js/burger.js"></script>
+<script>
+  const translations = {
+    fr: {
+      'nav.blog': 'Blog',
+      'nav.home': 'Accueil',
+      'nav.about': 'À propos de notre activité',
+      'nav.services': 'Nos services',
+      'nav.bills': 'Vos factures',
+      'nav.contact': 'Nous contacter',
+      'hero.title': 'Avec vos économies, quelle sera votre prochaine destination?',
+      'about.title': 'À propos de notre activité',
+      'about.subtitle': 'Votre spécialiste de l\'optimisation budgétaire',
+      'about.p1': 'En tant que conseiller, nous accompagnons les particuliers dans l\'optimisation de vos abonnements ainsi que dans la création d\'épargne. Nous offrons un éventail complet de services, adaptables selon vos besoins. Quels que soient vos objectifs, réalisons-les ensemble.',
+      'about.p2': 'Notre équipe d\'experts et prête à vous aider à réaliser des économies. Contactez-nous dès aujourd\'hui.',
+      'about.btn': 'Nous contacter',
+      'stats.saved': 'économisés en moyenne par client',
+      'stats.response': 'délai de réponse garanti',
+      'stats.free': 'gratuit et sans engagement',
+      'services.title': 'Nos services',
+      'services.s1.title': 'Optimisation budgétaire',
+      'services.s1.p': 'Notre objectif premier est de vous faire gagner de l\'argent sur vos abonnements. Des économies considérables peuvent être réalisées chaque année. Soyez zen, on fait jouer la concurrence pour vous et nous prenons en charge les démarches.',
+      'services.s2.title': 'Création d\'épargne',
+      'services.s2.p': 'Afin de constituer un fond d\'urgence pour un projet, faire un voyage, pour acquérir un bien immobilier ou pour votre retraite. Avec de l\'épargne vous aborderez l\'avenir avec sérénité. Commençons maintenant à bâtir votre épargne de demain.',
+      'services.s3.title': 'Investissement',
+      'services.s3.p': 'Notre expertise des marchés financiers à votre service. Que vous souhaitiez une analyse financière qu\'il s\'agisse d\'une action, un indice, une matière première, une devise, ou une crypto-monnaie. Nous analyserons ensemble l\'actif de votre choix.',
+      'bills.title': 'C\'est simple, envoyez-nous vos factures',
+      'bills.p1': 'Choisissez sur lesquels de vos abonnements vous souhaitez réaliser des économies. Nous nous chargeons d\'étudier vos factures et nous vous garantissons de vous faire payer le meilleur prix.',
+      'bills.p2': 'Une étude personnalisée vous sera envoyée sous 48h ouvrables.',
+      'bills.p3': 'Deux possibilités:<br>On a trouvé une offre attractive et on vous propose de changer de fournisseur ou vous avez déjà un tarif optimisé et, dans ce cas, on garde un œil sur votre contrat et on revient vers vous si une offre plus avantageuse se présente.',
+      'bills.p4': 'Pourquoi vos factures?',
+      'bills.p5': 'Car c\'est plus simple et cela nous permet d\'étudier avec précision votre situation.',
+      'bills.p6': 'Toutes vos données sont sécurisées avec une politique stricte de protection et de confidentialité. Nous ne faisons pas commerce de vos données.',
+      'contact.title': 'Nous contacter',
+      'contact.h3': 'Parlons ensemble',
+      'contact.p1': 'Notre équipe est à votre disposition pour répondre à toutes vos questions et vous accompagner dans l\'optimisation de votre budget.',
+      'contact.p2': 'Remplissez le formulaire et nous vous recontacterons dans les plus brefs délais pour discuter de vos besoins.',
+      'form.name': 'Nom complet',
+      'form.namePh': 'Jean Dupont',
+      'form.postal': 'Code postal',
+      'form.email': 'Adresse e-mail',
+      'form.emailPh': 'jean.dupont@example.com',
+      'form.phone': 'Téléphone',
+      'form.phonePh': '06 12 34 56 78',
+      'form.message': 'Votre message',
+      'form.messagePh': 'Décrivez votre projet ou vos besoins...',
+      'form.send': 'Envoyer le message',
+      'testimonial.title': 'Témoignage',
+      'testimonial.text': '« Je tenais à vous remercier pour toutes vos bonnes recommandations et la patience dont vous avez su prendre à mon égard dans la prise en main de mes dossiers et factures qui pour certaines devenaient assez coûteuses. Votre conseil pour le changement de banque à été salutaire car il me permet de réaliser aujourd\'hui une économie de plus de 200 euros à l\'année. Bien que réticent au départ, vous avez su me convaincre et surtout aider à franchir le pas. Pour mon fournisseur d\'accès, non seulement je paie moins et la cerise sur le gâteau cela m\'a permis d\'avoir des datas supplémentaires; ce qui m\'arrange bien car je passe beaucoup de temps sur internet. Bien cordialement »',
+      'blog.title': 'Blog',
+      'blog.subtitle': 'Conseils, actualités et astuces pour optimiser vos finances',
+      'blog.tag1': 'Épargne', 'blog.tag2': 'Abonnements', 'blog.tag3': 'Investissement',
+      'blog.a1.title': '5 conseils pour commencer à épargner dès aujourd\'hui',
+      'blog.a1.excerpt': 'Mettre de côté n\'est pas réservé aux hauts revenus. Découvrez comment créer une habitude d\'épargne efficace, quel que soit votre budget.',
+      'blog.a1.date': '12 mars 2026',
+      'blog.a2.title': 'Comment économiser 300€ par an sur vos abonnements',
+      'blog.a2.excerpt': 'Internet, mobile, énergie… Les Français paient en moyenne 30% de trop sur leurs abonnements. Voici les leviers à actionner pour réduire la facture.',
+      'blog.a2.date': '28 février 2026',
+      'blog.a3.title': 'Bitcoin, ETF, livret A : quelle stratégie pour 2026 ?',
+      'blog.a3.excerpt': 'Dans un contexte de marchés volatils, comment arbitrer entre sécurité et performance ? Décryptage des options disponibles pour un particulier.',
+      'blog.a3.date': '10 janvier 2026',
+      'blog.read': 'Lire l\'article →',
+      'footer.legal': 'Mentions légales | Lallier Finance 2026 - Tous droits réservés |',
+      'footer.hoster': 'Hébergé chez Amazon Web Services EMEA SARL, 38 avenue John F. Kennedy L-1855, Luxembourg',
+    },
+    en: {
+      'nav.home': 'Home',
+      'nav.about': 'About us',
+      'nav.services': 'Our services',
+      'nav.bills': 'Your bills',
+      'nav.contact': 'Contact us',
+      'hero.title': 'With your savings, what will be your next destination?',
+      'about.title': 'About our activity',
+      'about.subtitle': 'Your budget optimization specialist',
+      'about.p1': 'As an advisor, we support individuals in optimizing their subscriptions and building savings. We offer a full range of services, adaptable to your needs. Whatever your goals, let\'s achieve them together.',
+      'about.p2': 'Our team of experts is ready to help you save money. Contact us today.',
+      'about.btn': 'Contact us',
+      'stats.saved': 'saved on average per client',
+      'stats.response': 'guaranteed response time',
+      'stats.free': 'free and no commitment',
+      'services.title': 'Our services',
+      'services.s1.title': 'Budget optimization',
+      'services.s1.p': 'Our primary goal is to help you save money on your subscriptions. Considerable savings can be made every year. Sit back and relax — we handle the competition research and all the paperwork for you.',
+      'services.s2.title': 'Savings creation',
+      'services.s2.p': 'Whether it\'s building an emergency fund, planning a trip, purchasing real estate or preparing for retirement — with savings you\'ll face the future with peace of mind. Let\'s start building your savings today.',
+      'services.s3.title': 'Investment',
+      'services.s3.p': 'Our financial market expertise at your service. Whether you want a financial analysis of a stock, index, commodity, currency or cryptocurrency — we will analyze your chosen asset together.',
+      'bills.title': 'It\'s simple — send us your bills',
+      'bills.p1': 'Choose which subscriptions you want to save on. We analyze your bills and guarantee you the best price available.',
+      'bills.p2': 'A personalized study will be sent to you within 48 business hours.',
+      'bills.p3': 'Two outcomes:<br>We found a better deal and suggest switching provider — or your current rate is already optimized, in which case we keep an eye on your contract and reach out if a better offer comes up.',
+      'bills.p4': 'Why your bills?',
+      'bills.p5': 'It\'s simpler and allows us to study your situation with precision.',
+      'bills.p6': 'All your data is secured under a strict protection and confidentiality policy. We do not sell your data.',
+      'contact.title': 'Contact us',
+      'contact.h3': 'Let\'s talk',
+      'contact.p1': 'Our team is available to answer all your questions and help you optimize your budget.',
+      'contact.p2': 'Fill in the form and we\'ll get back to you as soon as possible to discuss your needs.',
+      'form.name': 'Full name',
+      'form.namePh': 'John Doe',
+      'form.postal': 'Postal code',
+      'form.email': 'Email address',
+      'form.emailPh': 'john.doe@example.com',
+      'form.phone': 'Phone',
+      'form.phonePh': '+33 6 12 34 56 78',
+      'form.message': 'Your message',
+      'form.messagePh': 'Describe your project or needs...',
+      'form.send': 'Send message',
+      'testimonial.title': 'Testimonial',
+      'testimonial.text': '"I wanted to thank you for all your great recommendations and the patience you showed in handling my files and bills, some of which had become quite costly. Your advice to switch banks was invaluable — it saves me over €200 a year. Although I was reluctant at first, you convinced me and helped me take the leap. For my internet provider, not only do I pay less, but I also got extra data — which suits me perfectly since I spend a lot of time online. Kind regards"',
+      'blog.title': 'Blog',
+      'blog.subtitle': 'Tips, news and advice to optimize your finances',
+      'blog.tag1': 'Savings', 'blog.tag2': 'Subscriptions', 'blog.tag3': 'Investment',
+      'blog.a1.title': '5 tips to start saving money today',
+      'blog.a1.excerpt': 'Saving money isn\'t just for high earners. Discover how to build an effective savings habit, whatever your budget.',
+      'blog.a1.date': 'March 12, 2026',
+      'blog.a2.title': 'How to save €300 a year on your subscriptions',
+      'blog.a2.excerpt': 'Internet, mobile, energy… French people pay on average 30% too much on their subscriptions. Here are the levers to pull to cut your bills.',
+      'blog.a2.date': 'February 28, 2026',
+      'blog.a3.title': 'Bitcoin, ETF, savings account: what strategy for 2026?',
+      'blog.a3.excerpt': 'In a context of volatile markets, how do you balance security and performance? A breakdown of the options available for individuals.',
+      'blog.a3.date': 'January 10, 2026',
+      'blog.read': 'Read article →',
+      'footer.legal': 'Legal notice | Lallier Finance 2026 - All rights reserved |',
+      'footer.hoster': 'Hosted by Amazon Web Services EMEA SARL, 38 avenue John F. Kennedy L-1855, Luxembourg',
+    }
+  };
+
+  function setLang(lang) {
+    document.documentElement.lang = lang;
+    document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    const t = translations[lang];
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (t[key] !== undefined) el.innerHTML = t[key];
+    });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+      const key = el.getAttribute('data-i18n-placeholder');
+      if (t[key] !== undefined) el.placeholder = t[key];
+    });
+    localStorage.setItem('lang', lang);
+  }
+
+  // Mettre à jour les liens du blog avec le paramètre de langue
+  function updateBlogLinks(lang) {
+    document.querySelectorAll('.blog-link').forEach(link => {
+      const url = link.getAttribute('href').split('?')[0];
+      link.setAttribute('href', url + '?lang=' + lang);
+    });
+  }
+
+  const originalSetLang = setLang;
+  setLang = function(lang) {
+    originalSetLang(lang);
+    updateBlogLinks(lang);
+  };
+
+  // Charger la langue sauvegardée
+  const savedLang = localStorage.getItem('lang') || 'fr';
+  setLang(savedLang);
+</script>
+<script>
+  // Animation des compteurs
+  function animateCounter(el) {
+    const target = parseInt(el.getAttribute('data-target'));
+    const duration = 1800;
+    const step = target / (duration / 16);
+    let current = 0;
+    const timer = setInterval(() => {
+      current += step;
+      if (current >= target) {
+        current = target;
+        clearInterval(timer);
+      }
+      el.textContent = Math.floor(current);
+    }, 16);
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.querySelectorAll('.stat-number').forEach(animateCounter);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+
+  document.querySelector('.stats-section') && observer.observe(document.querySelector('.stats-section'));
+
+  // Prix crypto en temps réel
+  function fetchCryptoPrices() {
+    fetch('https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,solana&vs_currencies=eur&include_24hr_change=true')
+      .then(res => res.json())
+      .then(data => {
+        const coins = [
+          { id: 'bitcoin',  priceEl: 'btc-price', changeEl: 'btc-change' },
+          { id: 'ethereum', priceEl: 'eth-price', changeEl: 'eth-change' },
+          { id: 'solana',   priceEl: 'sol-price', changeEl: 'sol-change' },
+        ];
+        coins.forEach(({ id, priceEl, changeEl }) => {
+          const price = data[id].eur;
+          const change = data[id].eur_24h_change;
+          document.getElementById(priceEl).textContent = price.toLocaleString('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+          const sign = change >= 0 ? '▲' : '▼';
+          const el = document.getElementById(changeEl);
+          el.textContent = sign + ' ' + Math.abs(change).toFixed(2) + '%';
+          el.className = 'btc-change ' + (change >= 0 ? 'up' : 'down');
+        });
+      })
+      .catch(() => {
+        ['btc-price', 'eth-price', 'sol-price'].forEach(id => {
+          document.getElementById(id).textContent = 'N/A';
+        });
+      });
+  }
+
+  fetchCryptoPrices();
+  setInterval(fetchCryptoPrices, 60000);
+
+  document.getElementById('ticker-refresh-btn').addEventListener('click', function() {
+    fetchCryptoPrices();
+    this.classList.remove('spinning');
+    void this.offsetWidth; // force reflow pour relancer l'animation
+    this.classList.add('spinning');
+    setTimeout(() => this.classList.remove('spinning'), 600);
+  });
+</script>
+</html>

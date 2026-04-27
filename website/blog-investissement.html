@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>Bitcoin, ETF, livret A : stratégie 2026 - Lallier Finance</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", sans-serif; color: #1a2e2d; background: #f8f9fa; line-height: 1.7; }
+    a { color: #025955; text-decoration: none; }
+    nav { background: rgba(255,255,255,0.97); backdrop-filter: blur(16px); padding: 18px 60px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 1px 0 rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 100; }
+    .nav-logo { font-size: 18px; font-weight: 800; color: #025955; }
+    .nav-right { display: flex; align-items: center; gap: 20px; }
+    .nav-back { font-size: 14px; font-weight: 600; color: #025955; }
+    .nav-back:hover { color: #397f77; }
+    .lang-switcher { display: flex; align-items: center; gap: 6px; }
+    .lang-btn { background: transparent; border: 1.5px solid #025955; color: #025955; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 700; cursor: pointer; font-family: "Inter", sans-serif; transition: all 0.2s; }
+    .lang-btn.active, .lang-btn:hover { background: #025955; color: white; }
+    .lang-sep { color: #ccc; font-size: 13px; }
+    .article-hero { background: linear-gradient(135deg, #025955, #014440); color: white; padding: 80px 60px; text-align: center; }
+    .article-tag { display: inline-block; background: rgba(255,255,255,0.15); color: white; font-size: 12px; font-weight: 700; padding: 5px 14px; border-radius: 20px; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 20px; }
+    .article-hero h1 { font-size: 42px; font-weight: 800; letter-spacing: -0.5px; max-width: 760px; margin: 0 auto 20px; line-height: 1.15; }
+    .article-date { opacity: 0.7; font-size: 14px; }
+    .article-body { max-width: 780px; margin: 60px auto; padding: 0 30px 80px; }
+    .article-body h2 { font-size: 26px; font-weight: 800; color: #025955; margin: 48px 0 16px; letter-spacing: -0.3px; }
+    .article-body p { font-size: 17px; color: #334; line-height: 1.85; margin-bottom: 20px; }
+    .invest-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin: 24px 0; }
+    .invest-card { background: white; border-radius: 16px; padding: 24px; text-align: center; box-shadow: 0 2px 12px rgba(2,89,85,0.07); border: 1px solid rgba(2,89,85,0.06); }
+    .invest-card .icon { font-size: 32px; margin-bottom: 12px; }
+    .invest-card h3 { font-size: 16px; font-weight: 700; color: #025955; margin-bottom: 8px; }
+    .invest-card .risk { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 10px; display: inline-block; margin-bottom: 10px; }
+    .risk-low { background: #e6f7ed; color: #1a7a3a; }
+    .risk-mid { background: #fff3e0; color: #b85c00; }
+    .risk-high { background: #fce8e8; color: #c0392b; }
+    .invest-card p { font-size: 13px; color: #4a6a69; }
+    .disclaimer { background: rgba(2,89,85,0.06); border-radius: 12px; padding: 20px 24px; font-size: 14px; color: #4a6a69; font-style: italic; margin-top: 40px; }
+    .cta-box { background: linear-gradient(135deg, #025955, #014440); color: white; border-radius: 20px; padding: 40px; text-align: center; margin-top: 40px; }
+    .cta-box h3 { font-size: 22px; font-weight: 700; margin-bottom: 12px; }
+    .cta-box p { opacity: 0.85; margin-bottom: 24px; }
+    .cta-btn { display: inline-block; background: white; color: #025955; padding: 13px 32px; border-radius: 12px; font-weight: 700; font-size: 15px; transition: all 0.2s; }
+    .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.15); }
+    @media (max-width: 600px) { .invest-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <span class="nav-logo">Lallier Finance</span>
+    <div class="nav-right">
+      <div class="lang-switcher">
+        <button class="lang-btn active" id="btn-fr" onclick="setLang('fr')">🇫🇷 FR</button>
+        <span class="lang-sep">|</span>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">🇬🇧 EN</button>
+      </div>
+      <a class="nav-back" href="index.html" data-i18n="back">← Retour au site</a>
+    </div>
+  </nav>
+
+  <div class="article-hero">
+    <div class="article-tag" data-i18n="tag">Investissement</div>
+    <h1 data-i18n="title">Bitcoin, ETF, livret A : quelle stratégie pour 2026 ?</h1>
+    <p class="article-date" data-i18n="date">10 janvier 2026</p>
+  </div>
+
+  <div class="article-body">
+    <p data-i18n="intro">Dans un contexte de marchés volatils, les épargnants se retrouvent face à un choix complexe. Sécurité ou rendement ? Court terme ou long terme ? Voici un décryptage des principales options disponibles en 2026.</p>
+
+    <h2 data-i18n="h2a">Comparer les options</h2>
+
+    <div class="invest-grid">
+      <div class="invest-card">
+        <div class="icon">🏦</div>
+        <h3 data-i18n="c1h">Livret A</h3>
+        <span class="risk risk-low" data-i18n="c1r">Risque faible</span>
+        <p data-i18n="c1p">3% garantis, liquidité totale. Idéal pour le fonds d'urgence (3 à 6 mois de charges).</p>
+      </div>
+      <div class="invest-card">
+        <div class="icon">📈</div>
+        <h3 data-i18n="c2h">ETF Monde</h3>
+        <span class="risk risk-mid" data-i18n="c2r">Risque modéré</span>
+        <p data-i18n="c2p">7-9% par an sur 10 ans en moyenne. La solution la plus efficace pour le long terme.</p>
+      </div>
+      <div class="invest-card">
+        <div class="icon">₿</div>
+        <h3 data-i18n="c3h">Bitcoin</h3>
+        <span class="risk risk-high" data-i18n="c3r">Risque élevé</span>
+        <p data-i18n="c3p">Potentiel de gain important, mais forte volatilité. À limiter à 5-10% du portefeuille.</p>
+      </div>
+    </div>
+
+    <h2 data-i18n="h2b">Quelle allocation selon votre profil ?</h2>
+    <p data-i18n="p1"><strong>Profil prudent :</strong> 70% Livret A / assurance-vie fonds euros, 30% ETF obligataires.</p>
+    <p data-i18n="p2"><strong>Profil équilibré :</strong> 30% fonds sécurisés, 60% ETF actions monde, 10% actifs alternatifs.</p>
+    <p data-i18n="p3"><strong>Profil dynamique :</strong> 80% ETF actions, 10% crypto, 10% liquidités. Horizon 10 ans minimum.</p>
+
+    <h2 data-i18n="h2c">Notre conseil pour 2026</h2>
+    <p data-i18n="p4">Quelle que soit la conjoncture, deux principes restent valables : diversifier et investir régulièrement. Un versement automatique mensuel, même modeste, surperforme généralement les tentatives de timing de marché.</p>
+
+    <div class="disclaimer" data-i18n="disclaimer">⚠️ Les informations contenues dans cet article sont à titre éducatif uniquement et ne constituent pas un conseil en investissement. Les performances passées ne préjugent pas des performances futures. Tout investissement comporte un risque de perte en capital.</div>
+
+    <div class="cta-box">
+      <h3 data-i18n="ctah">Construisons votre stratégie ensemble</h3>
+      <p data-i18n="ctap">Nos conseillers analysent votre profil et vous orientent vers les supports les plus adaptés.</p>
+      <a class="cta-btn" href="index.html#contact-us" data-i18n="ctabtn">Prendre rendez-vous</a>
+    </div>
+  </div>
+
+  <script>
+    const t = {
+      fr: {
+        back: '← Retour au site', tag: 'Investissement',
+        title: 'Bitcoin, ETF, livret A : quelle stratégie pour 2026 ?',
+        date: '10 janvier 2026',
+        intro: 'Dans un contexte de marchés volatils, les épargnants se retrouvent face à un choix complexe. Sécurité ou rendement ? Court terme ou long terme ? Voici un décryptage des principales options disponibles en 2026.',
+        h2a: 'Comparer les options',
+        c1h: 'Livret A', c1r: 'Risque faible', c1p: '3% garantis, liquidité totale. Idéal pour le fonds d\'urgence (3 à 6 mois de charges).',
+        c2h: 'ETF Monde', c2r: 'Risque modéré', c2p: '7-9% par an sur 10 ans en moyenne. La solution la plus efficace pour le long terme.',
+        c3h: 'Bitcoin', c3r: 'Risque élevé', c3p: 'Potentiel de gain important, mais forte volatilité. À limiter à 5-10% du portefeuille.',
+        h2b: 'Quelle allocation selon votre profil ?',
+        p1: 'Profil prudent : 70% Livret A / assurance-vie fonds euros, 30% ETF obligataires.',
+        p2: 'Profil équilibré : 30% fonds sécurisés, 60% ETF actions monde, 10% actifs alternatifs.',
+        p3: 'Profil dynamique : 80% ETF actions, 10% crypto, 10% liquidités. Horizon 10 ans minimum.',
+        h2c: 'Notre conseil pour 2026',
+        p4: 'Quelle que soit la conjoncture, deux principes restent valables : diversifier et investir régulièrement. Un versement automatique mensuel, même modeste, surperforme généralement les tentatives de timing de marché.',
+        disclaimer: '⚠️ Les informations contenues dans cet article sont à titre éducatif uniquement et ne constituent pas un conseil en investissement. Les performances passées ne préjugent pas des performances futures. Tout investissement comporte un risque de perte en capital.',
+        ctah: 'Construisons votre stratégie ensemble', ctap: 'Nos conseillers analysent votre profil et vous orientent vers les supports les plus adaptés.', ctabtn: 'Prendre rendez-vous',
+      },
+      en: {
+        back: '← Back to site', tag: 'Investment',
+        title: 'Bitcoin, ETF, savings account: what strategy for 2026?',
+        date: 'January 10, 2026',
+        intro: 'In a context of volatile markets, savers face a complex choice. Safety or returns? Short term or long term? Here is a breakdown of the main options available in 2026.',
+        h2a: 'Comparing the options',
+        c1h: 'Savings account', c1r: 'Low risk', c1p: '3% guaranteed, full liquidity. Ideal for your emergency fund (3 to 6 months of expenses).',
+        c2h: 'World ETF', c2r: 'Moderate risk', c2p: '7-9% per year on average over 10 years. The most efficient solution for long-term growth.',
+        c3h: 'Bitcoin', c3r: 'High risk', c3p: 'High potential gains but strong volatility. Keep it to 5-10% of your portfolio.',
+        h2b: 'What allocation for your profile?',
+        p1: 'Conservative profile: 70% savings account / capital-guaranteed life insurance, 30% bond ETFs.',
+        p2: 'Balanced profile: 30% secure funds, 60% global equity ETFs, 10% alternative assets.',
+        p3: 'Aggressive profile: 80% equity ETFs, 10% crypto, 10% cash. Minimum 10-year horizon.',
+        h2c: 'Our advice for 2026',
+        p4: 'Whatever the market conditions, two principles hold true: diversify and invest regularly. An automatic monthly contribution, even a small one, generally outperforms market-timing attempts.',
+        disclaimer: '⚠️ The information in this article is for educational purposes only and does not constitute investment advice. Past performance is not indicative of future results. All investments carry a risk of capital loss.',
+        ctah: 'Let\'s build your strategy together', ctap: 'Our advisors analyze your profile and guide you towards the most suitable options.', ctabtn: 'Book an appointment',
+      }
+    };
+
+    function setLang(lang) {
+      document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (t[lang][key]) el.textContent = t[lang][key];
+      });
+      localStorage.setItem('lang', lang);
+    }
+    const urlLang = new URLSearchParams(window.location.search).get("lang"); setLang(urlLang || localStorage.getItem("lang") || "fr");
+  </script>
+</body>
+</html>

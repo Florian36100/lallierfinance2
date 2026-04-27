@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>5 conseils pour épargner - Lallier Finance</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", sans-serif; color: #1a2e2d; background: #f8f9fa; line-height: 1.7; }
+    a { color: #025955; text-decoration: none; }
+    nav { background: rgba(255,255,255,0.97); backdrop-filter: blur(16px); padding: 18px 60px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 1px 0 rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 100; }
+    .nav-logo { font-size: 18px; font-weight: 800; color: #025955; }
+    .nav-right { display: flex; align-items: center; gap: 20px; }
+    .nav-back { font-size: 14px; font-weight: 600; color: #025955; }
+    .nav-back:hover { color: #397f77; }
+    .lang-switcher { display: flex; align-items: center; gap: 6px; }
+    .lang-btn { background: transparent; border: 1.5px solid #025955; color: #025955; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 700; cursor: pointer; font-family: "Inter", sans-serif; transition: all 0.2s; }
+    .lang-btn.active, .lang-btn:hover { background: #025955; color: white; }
+    .lang-sep { color: #ccc; font-size: 13px; }
+    .article-hero { background: linear-gradient(135deg, #025955, #014440); color: white; padding: 80px 60px; text-align: center; }
+    .article-tag { display: inline-block; background: rgba(255,255,255,0.15); color: white; font-size: 12px; font-weight: 700; padding: 5px 14px; border-radius: 20px; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 20px; }
+    .article-hero h1 { font-size: 42px; font-weight: 800; letter-spacing: -0.5px; max-width: 760px; margin: 0 auto 20px; line-height: 1.15; }
+    .article-date { opacity: 0.7; font-size: 14px; }
+    .article-body { max-width: 780px; margin: 60px auto; padding: 0 30px 80px; }
+    .article-body h2 { font-size: 26px; font-weight: 800; color: #025955; margin: 48px 0 16px; letter-spacing: -0.3px; }
+    .article-body p { font-size: 17px; color: #334; line-height: 1.85; margin-bottom: 20px; }
+    .tip-card { background: white; border-radius: 16px; padding: 28px 32px; margin: 24px 0; border-left: 4px solid #025955; box-shadow: 0 2px 12px rgba(2,89,85,0.08); }
+    .tip-card h3 { font-size: 18px; font-weight: 700; color: #025955; margin-bottom: 10px; }
+    .tip-card p { font-size: 15px; margin: 0; color: #4a6a69; }
+    .tip-number { display: inline-block; background: #025955; color: white; width: 28px; height: 28px; border-radius: 50%; font-size: 13px; font-weight: 700; text-align: center; line-height: 28px; margin-right: 10px; }
+    .cta-box { background: linear-gradient(135deg, #025955, #014440); color: white; border-radius: 20px; padding: 40px; text-align: center; margin-top: 60px; }
+    .cta-box h3 { font-size: 22px; font-weight: 700; margin-bottom: 12px; }
+    .cta-box p { opacity: 0.85; margin-bottom: 24px; }
+    .cta-btn { display: inline-block; background: white; color: #025955; padding: 13px 32px; border-radius: 12px; font-weight: 700; font-size: 15px; transition: all 0.2s; }
+    .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.15); }
+  </style>
+</head>
+<body>
+  <nav>
+    <span class="nav-logo">Lallier Finance</span>
+    <div class="nav-right">
+      <div class="lang-switcher">
+        <button class="lang-btn active" id="btn-fr" onclick="setLang('fr')">🇫🇷 FR</button>
+        <span class="lang-sep">|</span>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">🇬🇧 EN</button>
+      </div>
+      <a class="nav-back" href="index.html" data-i18n="back">← Retour au site</a>
+    </div>
+  </nav>
+
+  <div class="article-hero">
+    <div class="article-tag" data-i18n="tag">Épargne</div>
+    <h1 data-i18n="title">5 conseils pour commencer à épargner dès aujourd'hui</h1>
+    <p class="article-date" data-i18n="date">12 mars 2026</p>
+  </div>
+
+  <div class="article-body">
+    <p data-i18n="intro">Mettre de côté n'est pas réservé aux hauts revenus. Avec les bonnes habitudes, n'importe qui peut construire une épargne solide — même en partant de zéro. Voici cinq conseils concrets pour démarrer.</p>
+
+    <h2 data-i18n="h2a">Pourquoi épargner dès maintenant ?</h2>
+    <p data-i18n="p1">Plus vous commencez tôt, plus les intérêts composés travaillent pour vous. 50€ économisés par mois à 25 ans valent bien plus que 200€ économisés à 45 ans. Le temps est votre meilleur allié.</p>
+
+    <div class="tip-card">
+      <h3><span class="tip-number">1</span> <span data-i18n="t1h">Payez-vous en premier</span></h3>
+      <p data-i18n="t1p">Dès réception de votre salaire, virez automatiquement un montant fixe sur un compte épargne. Même 20€. L'idée : épargner avant de dépenser, pas l'inverse.</p>
+    </div>
+    <div class="tip-card">
+      <h3><span class="tip-number">2</span> <span data-i18n="t2h">Fixez-vous un objectif concret</span></h3>
+      <p data-i18n="t2p">Un fonds d'urgence de 3 mois de charges, un voyage, un apport immobilier… Un objectif précis est bien plus motivant qu'une épargne abstraite.</p>
+    </div>
+    <div class="tip-card">
+      <h3><span class="tip-number">3</span> <span data-i18n="t3h">Automatisez tout</span></h3>
+      <p data-i18n="t3p">Mettez en place un virement automatique le jour de votre paie. Ce que vous ne voyez pas, vous ne le dépensez pas. La régularité prime sur le montant.</p>
+    </div>
+    <div class="tip-card">
+      <h3><span class="tip-number">4</span> <span data-i18n="t4h">Réduisez vos charges fixes</span></h3>
+      <p data-i18n="t4p">Abonnements inutilisés, forfait mobile trop cher, assurance non optimisée… Chaque euro économisé sur vos charges est un euro supplémentaire à épargner.</p>
+    </div>
+    <div class="tip-card">
+      <h3><span class="tip-number">5</span> <span data-i18n="t5h">Choisissez le bon support</span></h3>
+      <p data-i18n="t5p">Livret A, PEL, assurance-vie, PEA… Chaque enveloppe a ses avantages. L'essentiel est de commencer. Vous optimiserez ensuite avec un conseiller.</p>
+    </div>
+
+    <div class="cta-box">
+      <h3 data-i18n="ctah">Vous souhaitez un bilan personnalisé ?</h3>
+      <p data-i18n="ctap">Notre équipe analyse votre situation gratuitement et vous aide à construire votre stratégie d'épargne.</p>
+      <a class="cta-btn" href="index.html#contact-us" data-i18n="ctabtn">Nous contacter gratuitement</a>
+    </div>
+  </div>
+
+  <script>
+    const t = {
+      fr: {
+        back: '← Retour au site', tag: 'Épargne',
+        title: '5 conseils pour commencer à épargner dès aujourd\'hui',
+        date: '12 mars 2026',
+        intro: 'Mettre de côté n\'est pas réservé aux hauts revenus. Avec les bonnes habitudes, n\'importe qui peut construire une épargne solide — même en partant de zéro. Voici cinq conseils concrets pour démarrer.',
+        h2a: 'Pourquoi épargner dès maintenant ?',
+        p1: 'Plus vous commencez tôt, plus les intérêts composés travaillent pour vous. 50€ économisés par mois à 25 ans valent bien plus que 200€ économisés à 45 ans. Le temps est votre meilleur allié.',
+        t1h: 'Payez-vous en premier', t1p: 'Dès réception de votre salaire, virez automatiquement un montant fixe sur un compte épargne. Même 20€. L\'idée : épargner avant de dépenser, pas l\'inverse.',
+        t2h: 'Fixez-vous un objectif concret', t2p: 'Un fonds d\'urgence de 3 mois de charges, un voyage, un apport immobilier… Un objectif précis est bien plus motivant qu\'une épargne abstraite.',
+        t3h: 'Automatisez tout', t3p: 'Mettez en place un virement automatique le jour de votre paie. Ce que vous ne voyez pas, vous ne le dépensez pas. La régularité prime sur le montant.',
+        t4h: 'Réduisez vos charges fixes', t4p: 'Abonnements inutilisés, forfait mobile trop cher, assurance non optimisée… Chaque euro économisé sur vos charges est un euro supplémentaire à épargner.',
+        t5h: 'Choisissez le bon support', t5p: 'Livret A, PEL, assurance-vie, PEA… Chaque enveloppe a ses avantages. L\'essentiel est de commencer. Vous optimiserez ensuite avec un conseiller.',
+        ctah: 'Vous souhaitez un bilan personnalisé ?', ctap: 'Notre équipe analyse votre situation gratuitement et vous aide à construire votre stratégie d\'épargne.', ctabtn: 'Nous contacter gratuitement',
+      },
+      en: {
+        back: '← Back to site', tag: 'Savings',
+        title: '5 tips to start saving money today',
+        date: 'March 12, 2026',
+        intro: 'Saving money isn\'t just for high earners. With the right habits, anyone can build solid savings — even starting from zero. Here are five concrete tips to get started.',
+        h2a: 'Why start saving now?',
+        p1: 'The earlier you start, the harder compound interest works for you. €50 saved per month at age 25 is worth far more than €200 saved at 45. Time is your greatest ally.',
+        t1h: 'Pay yourself first', t1p: 'As soon as your salary arrives, automatically transfer a fixed amount to a savings account. Even €20. The idea: save before you spend, not the other way around.',
+        t2h: 'Set a concrete goal', t2p: 'An emergency fund covering 3 months of expenses, a trip, a property down payment… A specific goal is far more motivating than abstract saving.',
+        t3h: 'Automate everything', t3p: 'Set up an automatic transfer on payday. What you don\'t see, you don\'t spend. Consistency matters more than the amount.',
+        t4h: 'Cut your fixed costs', t4p: 'Unused subscriptions, an overpriced phone plan, unoptimized insurance… Every euro saved on your bills is an extra euro to save.',
+        t5h: 'Choose the right savings vehicle', t5p: 'Livret A, PEL, life insurance, PEA… Each account has its advantages. The key is to start. You can optimize later with an advisor.',
+        ctah: 'Want a personalized review?', ctap: 'Our team analyzes your situation for free and helps you build your savings strategy.', ctabtn: 'Contact us for free',
+      }
+    };
+
+    function setLang(lang) {
+      document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (t[lang][key]) el.textContent = t[lang][key];
+      });
+      localStorage.setItem('lang', lang);
+    }
+    const urlLang = new URLSearchParams(window.location.search).get("lang"); setLang(urlLang || localStorage.getItem("lang") || "fr");
+  </script>
+</body>
+</html>
